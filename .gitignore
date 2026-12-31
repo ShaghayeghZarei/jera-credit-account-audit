@@ -1,0 +1,27 @@
+# NEVER COMMIT SOURCE DATA OR GENERATED RESULTS
+*.csv
+!model_settings.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.7z
+*.zip
+*.pdf
+*.docx
+*.json
+!run_settings.json
+data/
+results/
+outputs/
+original_run/
+checked/
+private/
+.venv/
+__pycache__/
+*.pyc
+.env
